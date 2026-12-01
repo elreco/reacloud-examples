@@ -1,10 +1,20 @@
-# Trace an Electron checkout with REA Cloud
+# REA Cloud investigations
+
+Explore three common software behaviors and build a small tool of your own around what you find.
+
+| Start with | Investigate | Build |
+| --- | --- | --- |
+| [GitHub Markdown](workshops/markdown/) | Why do identical headings have different links? | A live Markdown outline with clickable anchors. |
+| [Git](workshops/git-ignore/) | Why is a report ignored despite an exception? | A rule inspector that shows the exact `.gitignore` line. |
+| [FFmpeg](workshops/ffmpeg-silence/) | Which quiet parts are long enough to cut? | A waveform and timestamped cut list. |
+
+Use the [interactive gallery](https://reacloud.app/examples/#workspace-preview) and the [suggestions in Studio](https://studio.reacloud.app/) to start. The exercises use original fixture files. Run `node --test workshops/verify.mjs` with Git and Node.js. Install FFmpeg and set `VERIFY_WITH_FFMPEG=1` to cross-check the WAV results against FFmpeg itself.
+
+## Earlier Electron checkout investigation
 
 Add a fifth €12 item to this tiny Electron app. The order total goes from **€52.90 to €54.00**. Can you find both rules that explain the €1.10 difference?
 
-[Try the interactive demo in your browser](https://reacloud.app/examples/?utm_source=github&utm_medium=referral&utm_campaign=electron-launch#workspace-preview). The public demo opens without an account.
-
-## Run the investigation in REA Cloud
+### Run the checkout investigation in REA Cloud
 
 1. Download this repository as a ZIP and open the sample files.
 2. [Start a free REA Cloud trial](https://reacloud.app/pricing/?utm_source=github&utm_medium=referral&utm_campaign=electron-launch) and add the six app files to one project in your workspace.
