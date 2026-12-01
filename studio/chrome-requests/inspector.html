@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Request inspector</title><script type="module" src="/inspector.js"></script>
+  <style>
+    :root{color-scheme:dark;font:16px/1.55 system-ui;background:#0d1017;color:#eff2fa}
+    main{max-width:69rem;margin:5vh auto;padding:1.75rem}
+    h1{font-size:clamp(2rem,4vw,3rem);margin:0}p,label{color:#aab8d2}
+    input{accent-color:#99b2ff} .table{overflow:auto;margin-top:1.25rem}
+    table{width:100%;border-collapse:collapse;min-width:34rem;text-align:left;background:#171e2e}
+    th,td{padding:1rem;border-bottom:1px solid #3c485f}
+    [data-failed]{color:#ffb6a4} a{color:#b6c7ff}
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Request inspector</h1><p>Compare the two stock checks recorded in Chromium.</p>
+    <label><input id="failures" type="checkbox"> Only failures</label>
+    <div class="table"><table><thead><tr><th scope="col">Action</th><th scope="col">Request</th><th scope="col">Status</th><th scope="col">UI result</th></tr></thead><tbody id="results"></tbody></table></div>
+    <p id="count" aria-live="polite"></p>
+    <a href="/">Open the example app</a>
+  </main>
+</body>
+</html>

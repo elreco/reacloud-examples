@@ -1,0 +1,4 @@
+[
+  { "action": "Check current product", "method": "GET", "path": "/api/stock?item=available", "status": 200, "result": "7 items in stock" },
+  { "action": "Check archived product", "method": "GET", "path": "/api/stock?item=archived", "status": 404, "result": "Product archived" }
+]
