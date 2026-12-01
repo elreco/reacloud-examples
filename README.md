@@ -1,6 +1,16 @@
-# REA Cloud investigations
+# REA Cloud examples
 
-Explore three common software behaviors and build a small tool of your own around what you find.
+Reproduce three software investigations with small inputs and concrete checks. This public repository contains the example files. [REA Cloud](https://reacloud.app/examples/?utm_source=github&utm_medium=referral&utm_campaign=studio_examples) runs the investigations in a browser workspace with [REA, the open-source Reverse Engineer Anything toolkit](https://github.com/morluto/rea), already installed.
+
+| Investigation | What you can verify |
+| --- | --- |
+| [Electron clipboard bridge](studio/clipboard-electron/) | Follow `notes:copy` through preload and main and identify the plain-text and HTML payloads. Compare the practice app with [REA’s published Notion Desktop study](https://rea.tools/showcase/notion/). |
+| [Microsoft’s VS Code Cat Coding sample](https://github.com/microsoft/vscode-extension-samples/tree/ea85cf9019d7d777b666445e6988a712096e0cd9/webview-sample) | Follow the refactor command into the webview and explain why 41 becomes 21. |
+| [Chromium request inspector](studio/chrome-requests/) | Capture a successful stock lookup and a missing item. Open the working inspector and filter the recorded HTTP 200 and 404 responses. |
+
+[Try the interactive inspector](https://reacloud.app/examples/?utm_source=github&utm_medium=referral&utm_campaign=studio_examples#workspace-preview) · [Download the example ZIP](https://github.com/elreco/reacloud-examples/releases/download/rea-studio-v1/rea-studio-examples.zip) · [Open REA Cloud Studio](https://studio.reacloud.app/)
+
+## More workshops
 
 | Start with | Investigate | Build |
 | --- | --- | --- |
@@ -8,9 +18,10 @@ Explore three common software behaviors and build a small tool of your own aroun
 | [Git](workshops/git-ignore/) | Why is a report ignored despite an exception? | A rule inspector that shows the exact `.gitignore` line. |
 | [FFmpeg](workshops/ffmpeg-silence/) | Which quiet parts are long enough to cut? | A waveform and timestamped cut list. |
 
-Use the [interactive gallery](https://reacloud.app/examples/#workspace-preview) and the [suggestions in Studio](https://studio.reacloud.app/) to start. The exercises use original fixture files. Run `node --test workshops/verify.mjs` with Git and Node.js. Install FFmpeg and set `VERIFY_WITH_FFMPEG=1` to cross-check the WAV results against FFmpeg itself.
+The exercises use original fixture files. Run `node --test workshops/verify.mjs` with Git and Node.js. Install FFmpeg and set `VERIFY_WITH_FFMPEG=1` to cross-check the WAV results against FFmpeg itself.
 
-## Earlier Electron checkout investigation
+## Electron checkout investigation
+
 
 Add a fifth €12 item to this tiny Electron app. The order total goes from **€52.90 to €54.00**. Can you find both rules that explain the €1.10 difference?
 
