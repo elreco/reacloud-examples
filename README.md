@@ -10,6 +10,8 @@ Reproduce three software investigations with small inputs and concrete checks. T
 
 [Try the interactive inspector](https://reacloud.app/examples/?utm_source=github&utm_medium=referral&utm_campaign=studio_examples#workspace-preview) · [Download the example ZIP](https://github.com/elreco/reacloud-examples/releases/download/rea-studio-v1/rea-studio-examples.zip) · [Open REA Cloud Studio](https://studio.reacloud.app/)
 
+[![Chromium request inspector showing the recorded HTTP 200 and 404 responses](https://github.com/elreco/reacloud-examples/releases/download/rea-studio-v1/04-browser-inspector.png)](https://reacloud.app/examples/?utm_source=github&utm_medium=referral&utm_campaign=studio_examples#workspace-preview)
+
 ## More workshops
 
 | Start with | Investigate | Build |
@@ -21,7 +23,6 @@ Reproduce three software investigations with small inputs and concrete checks. T
 The exercises use original fixture files. Run `node --test workshops/verify.mjs` with Git and Node.js. Install FFmpeg and set `VERIFY_WITH_FFMPEG=1` to cross-check the WAV results against FFmpeg itself.
 
 ## Electron checkout investigation
-
 
 Add a fifth €12 item to this tiny Electron app. The order total goes from **€52.90 to €54.00**. Can you find both rules that explain the €1.10 difference?
 
