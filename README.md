@@ -2,6 +2,8 @@
 
 Reproduce three software investigations with small inputs and concrete checks. This public repository contains the example files. [REA Cloud](https://reacloud.app/examples/?utm_source=github&utm_medium=referral&utm_campaign=studio_examples) runs the investigations in a browser workspace with [REA, the open-source Reverse Engineer Anything toolkit](https://github.com/morluto/rea), already installed.
 
+If you're opening your first workspace, start with the browser setup guide. [How to use REA Tools online](https://reacloud.app/guides/)
+
 | Investigation | What you can verify |
 | --- | --- |
 | [Electron clipboard bridge](studio/clipboard-electron/) | Follow `notes:copy` through preload and main and identify the plain-text and HTML payloads. Compare the practice app with [REA’s published Notion Desktop study](https://rea.tools/showcase/notion/). |
