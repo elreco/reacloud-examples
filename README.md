@@ -14,6 +14,13 @@ If you're opening your first workspace, start with the browser setup guide. [How
 
 [![Chromium request inspector showing the recorded HTTP 200 and 404 responses](https://github.com/elreco/reacloud-examples/releases/download/rea-studio-v1/04-browser-inspector.png)](https://reacloud.app/examples/?utm_source=github&utm_medium=referral&utm_campaign=studio_examples#workspace-preview)
 
+## Play and modify Orbite
+
+Can you survive 30 seconds? Play this original game in your browser, then use REA to trace how a small WebAssembly module decides where the boss fires. Change one attack pattern and replay it in Studio.
+
+[Play Orbite](https://reacloud.app/examples/?utm_source=github&utm_medium=readme&utm_campaign=orbite_demo) · [Download the project archive](https://github.com/elreco/reacloud-examples/releases/tag/orbite-v1) · [Open the example in Studio](https://studio.reacloud.app/reacloud/examples/orbite?studioLang=en&lang=en)
+
+
 ## More workshops
 
 | Start with | Investigate | Build |
